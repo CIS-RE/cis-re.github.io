@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>RE: | Rethink the way you drink</title>
+<meta name="description" content="RE: is a straw with nutrient beads inside. A student project from Hangzhou. Prototype concept, not for sale.">
+<meta name="theme-color" content="#c6dc8c">
+<meta name="format-detection" content="telephone=no">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-tone="light">
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="mark" viewBox="6 2 208 100"><path d="M8.3 98V13h35.9c8 0 14 .9 20 5.9 6.5 5 9 12.6 9 22.2 0 11.5-5.2 20.7-14 24.7L74.3 98H56.1L42.3 69.2H24.3V98zM24.3 54.2h19.1c9.5 0 13.6-6 13.6-13.1S52.9 28 43.4 28H24.3z" fill="currentColor"/><path d="M75.3 98V13h55.4v15H91.3v18.2h32.3v15H91.3V83h39.4v15z" fill="currentColor"/><path d="M164 40V26C164 14 171 8 183 8H206" fill="none" stroke="var(--m1,#86a557)" stroke-width="8" stroke-linecap="round"/><circle cx="164" cy="60" r="11.5" fill="var(--m1,#86a557)"/><circle cx="164" cy="88" r="11.5" fill="var(--m2,#4c6a1e)"/></symbol></svg>
+
+<div class="load" id="load" aria-hidden="true"><i></i></div>
+<div class="wipe" id="wipe" aria-hidden="true"></div>
+<a class="skip" href="#film" data-zh="跳到正文">Skip the animation</a>
+
+<header class="top">
+  <a class="brand" href="#home" aria-label="RE: home" data-zh-label="RE: 首页"><svg aria-hidden="true"><use href="#mark"/></svg></a>
+  <nav id="menu" aria-label="Main" data-zh-label="主菜单">
+    <a href="#inside" data-zh="内部结构">Inside</a>
+    <a href="#sip" data-zh="试喝一口">Take a sip</a>
+    <a href="#lines" data-zh="三款产品">The three</a>
+    <a href="#film" data-zh="广告片">Advert</a>
+    <a href="#road" data-zh="我们的进展">Progress</a>
+    <a href="#team" data-zh="团队">Team</a>
+  </nav>
+  <button class="lang" id="lang" type="button" aria-label="切换到中文" lang="zh-CN">中文</button>
+  <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu" data-zh-label="打开菜单"><i></i><i></i></button>
+</header>
+
+<div class="track" aria-hidden="true"><i id="trackBead"></i></div>
+
+<main>
+<section class="story" id="home" aria-label="The RE: story" data-zh-label="RE: 的故事">
+  <div class="stage">
+    <canvas id="gl" aria-hidden="true"></canvas>
+    <div class="flash" id="flash" aria-hidden="true"></div>
+    <div class="hit" aria-hidden="true"></div>
+
+    <div class="beat hero" data-in="-1" data-out=".42">
+      <h1 data-zh="RE:THINK <br>重新定义你的喝法">RE:THINK the <br>way you drink</h1>
+      <div class="hero-side">
+        <p data-zh="一根里面藏着营养珠粒的吸管。放进你手边的饮料，直接喝。">A straw with nutrient beads inside. Put it in the drink you already have, then sip.</p>
+        <p class="cue"><i aria-hidden="true"></i><span data-zh="向下滚动，跟着珠子走">Scroll, and follow the bead</span></p>
+      </div>
+    </div>
+
+    <p class="beat calm" data-in="1.2" data-out="3.4" data-zh="不用冲粉。<br>不用摇。<br>不用多带一个瓶子。">No powder. <br>No shaking. <br>No extra bottle.</p>
+
+    <div class="beat tl" data-in="3.74" data-out="4.28">
+      <h2 data-zh="它看起来像吸管，<br>因为它就是吸管。">It looks like a straw <br>because it is one.</h2>
+      <p data-zh="外壳计划用玉米淀粉基材料，而不是塑料。">The shell is planned in a corn starch material instead of plastic.</p>
+    </div>
+    <div class="beat tl" data-in="4.5" data-out="5.1">
+      <h2 data-zh="不同的地方在里面。">The difference is inside.</h2>
+      <p data-zh="一个吸口、两片过滤网，中间是一段装满珠粒的小仓。">A mouthpiece, two filters, and a chamber of beads between them.</p>
+    </div>
+    <div class="beat tl" data-in="5.32" data-out="5.86">
+      <h2 data-zh="饮料能过去，<br>珠子过不去。">The drink gets through. <br>The beads don’t.</h2>
+      <p data-zh="小仓两头各有一片过滤网。孔径还没有确定。">There’s a filter at each end of the chamber. We’re still deciding how big the holes should be.</p>
+    </div>
+    <div class="beat tl" data-in="6.04" data-out="6.5">
+      <h2 data-zh="营养在珠子里。">The nutrients ride in the beads.</h2>
+      <p data-zh="我们的设想是：你一边喝，珠子一边溶解。溶解和安全性都还没有测试。">The idea is that they dissolve while you drink. We haven’t tested the dissolving or the safety yet.</p>
+    </div>
+
+    <div class="callouts" aria-hidden="true">
+      <span data-k="mouth"><b data-zh="吸口">Mouthpiece</b></span><span data-k="ftop"><b data-zh="过滤网">Filter</b></span><span data-k="beads"><b data-zh="珠粒">Beads</b></span><span data-k="fbot"><b data-zh="过滤网">Filter</b></span><span data-k="inlet"><b data-zh="进液口">Inlet</b></span>
+    </div>
+
+    <div class="beat tl drink" data-in="7.3" data-out="8.8" data-hit>
+      <h2 data-zh="随便选一杯冷饮。">Pick a drink. <br>Any cold drink.</h2>
+      <div class="drinks" role="radiogroup" aria-label="Drink" data-zh-label="饮料">
+        <button type="button" role="radio" aria-checked="true" data-drink="water" data-zh="水">Water</button>
+        <button type="button" role="radio" aria-checked="false" data-drink="coffee" data-zh="冰咖啡">Iced coffee</button>
+        <button type="button" role="radio" aria-checked="false" data-drink="juice" data-zh="橙汁">Orange juice</button>
+        <button type="button" role="radio" aria-checked="false" data-drink="tea" data-zh="奶茶">Milk tea</button>
+      </div>
+      <button type="button" class="sip" id="sip"><span class="sip-fill" aria-hidden="true"></span><span class="sip-t" id="sipT">Hold to sip</span></button>
+      <p class="small" data-zh="示意动画。我们还没有测试珠子会怎样溶解。">This is an illustration. We haven’t tested how the beads dissolve yet.</p>
+    </div>
+
+    <div class="beat tl ride" data-in="9.32" data-out="9.90">
+      <h2 data-zh="现在，<br>你就是那杯饮料。">Now you’re <br>the drink.</h2>
+    </div>
+    <div class="beat tl ride" data-in="9.90" data-out="10.32">
+      <h2 data-zh="先穿过<br>一片过滤网。">First, through <br>a filter.</h2>
+    </div>
+    <div class="beat tl ride" data-in="10.48" data-out="11.20">
+      <h2 data-zh="然后，<br>从珠子旁边经过。">Then past <br>the beads.</h2>
+      <p data-zh="按我们的设想，营养在这里进入饮料。这是示意动画，还没有测试。">This is where the nutrients would go in. It’s an illustration, and we haven’t tested it yet.</p>
+    </div>
+    <div class="beat tl ride" data-in="11.32" data-out="11.98">
+      <h2 data-zh="这就是一口。">That’s one sip.</h2>
+    </div>
+
+    <div class="beat tl line" data-in="12.14" data-out="12.86" id="b-vita">
+      <h2>RE:VITA</h2>
+      <p class="big" data-zh="维生素 A、B1、B2、B12 和 C。">Vitamins A, B1, B2, B12 and C.</p>
+      <p data-zh="为早晨设计，配你桌上那杯饮料。">Planned for the morning, with whatever’s on your desk.</p>
+      <p class="small" data-zh="3D 概念图。剂量还没有确定。">3D concept render. No dose has been set.</p>
+      <p class="small tip" data-zh="拖动包装可以转动它。">Drag the pack to spin it.</p>
+    </div>
+    <div class="beat tl line" data-in="13.20" data-out="14.06" id="b-hydrate">
+      <h2>RE:HYDRATE</h2>
+      <p class="big" data-zh="电解质。">Electrolytes.</p>
+      <p data-zh="为跑步、比赛或体育课之后设计。">Planned for after a run, a match or PE.</p>
+      <p class="small" data-zh="3D 概念图。剂量还没有确定。">3D concept render. No dose has been set.</p>
+      <p class="small tip" data-zh="拖动包装可以转动它。">Drag the pack to spin it.</p>
+    </div>
+    <div class="beat tl line" data-in="14.40" data-out="16.70" id="b-glow">
+      <h2>RE:GLOW</h2>
+      <p class="big" data-zh="胶原蛋白。">Collagen.</p>
+      <p data-zh="为成年人的晚间放松时刻设计。我们不做任何美容宣称。">Planned for adults winding down in the evening. We make no beauty claims.</p>
+      <p class="small" data-zh="3D 概念图。剂量还没有确定。">3D concept render. No dose has been set.</p>
+      <p class="small tip" data-zh="拖动包装可以转动它。">Drag the pack to spin it.</p>
+    </div>
+  </div>
+</section>
+
+<section class="film" id="film" aria-labelledby="filmT">
+  <div class="film-box" id="filmBox">
+    <video id="ad" playsinline preload="none" poster="media/re-advert-poster.jpg" width="1920" height="1080" aria-label="The RE: advert. Three people with busy routines, then the RE: straw and its three versions." data-zh-label="RE: 广告片。三个忙碌的人，然后是 RE: 吸管和它的三款产品。"><source src="media/re-advert.mp4" type="video/mp4"></video>
+    <button class="play" id="play" type="button"><span class="play-i" aria-hidden="true"></span><span id="filmT" data-zh="播放我们的广告，33 秒">Play our advert, 33 seconds</span></button>
+    <p class="film-err" id="filmErr" role="status" hidden data-zh="广告片加载失败。请检查网络后再试。">The advert didn’t load. Check your connection and press play again.</p>
+  </div>
+  <p class="film-cap" data-zh="由我们自己拍摄和出演。产品画面是 3D 概念图。">We filmed it and we’re in it. The product shots are 3D concept renders.</p>
+</section>
+
+<section class="road" id="road" aria-labelledby="roadT">
+  <div class="road-pin">
+    <h2 id="roadT" data-zh="我们赢了杭州站。<br>下一站，MEC。">We won Hangzhou. <br>MEC is next.</h2>
+    <div class="road-view"><div class="road-run" id="roadRun">
+      <div class="pipe" aria-hidden="true"><i id="pipeFill"></i></div>
+      <ol>
+        <li data-s="done"><i aria-hidden="true"></i><h3 data-zh="一根老吸管">An old straw</h3><p data-zh="小时候的调味牛奶吸管。大人的版本会是什么样？">Flavoured milk straws from when we were kids. What would a grown-up one look like?</p></li>
+        <li data-s="done"><i aria-hidden="true"></i><h3 data-zh="RE:VITA 变成 RE:">RE:VITA became RE:</h3><p data-zh="一款产品变成一个品牌，下面有三款。">One product turned into a brand with three.</p></li>
+        <li data-s="done"><i aria-hidden="true"></i><h3 data-zh="赢得杭州 HAWKS">We won Hangzhou HAWKS</h3><p data-zh="2026 年 12 月 9 日，路演日。">Pitch Day, 9 December 2026.</p></li>
+        <li data-s="now"><i aria-hidden="true"></i><h3 data-zh="MEC">MEC</h3><p data-zh="我们现在在这里，正在准备下一轮。">We’re here now, getting ready for the next round.</p></li>
+        <li data-s="next"><i aria-hidden="true"></i><h3 data-zh="真正的测试">Real tests</h3><p data-zh="溶解、材料和食品安全，由有资质的人来做。">Dissolving, materials and food safety, done by people qualified to do it.</p></li>
+        <li data-s="next"><i aria-hidden="true"></i><h3 data-zh="一万根试产">A pilot of 10,000</h3><p data-zh="只有测试通过，我们才会开始卖。">We won’t sell any until the tests are passed.</p></li>
+      </ol>
+    </div></div>
+  </div>
+</section>
+
+<section class="know" id="know" aria-label="What we know and don’t know" data-zh-label="我们知道和不知道的">
+  <div class="know-a">
+    <h2 data-zh="我们知道的">What we know</h2>
+    <ul>
+      <li><h3 data-zh="人们在乎健康">People care about this</h3><p data-zh="麦肯锡 2025 年的调查中，94% 的中国受访者说健康是首要或重要的事。">In a 2025 McKinsey survey, 94% of the people asked in China said wellness is a top or important priority.</p></li>
+      <li><h3 data-zh="珠粒吸管做得出来">Bead straws can be made</h3><p data-zh="国外已经有公司在卖。据报道，瑞幸也在 2026 年 7 月推出了一款，只配自家咖啡。我们想做的是能配任何冷饮的那一款。">Companies abroad already sell them, and Luckin reportedly launched one in July 2026 for its own coffee. We want ours to work with any cold drink.</p></li>
+      <li><h3 data-zh="玉米基吸管在中国已有生产">Corn-based straws are made here</h3><p data-zh="我们在网上找到了四家中国工厂。我们还没有联系他们。">We found four factories in China online. We haven’t spoken to them yet.</p></li>
+      <li><h3 data-zh="计划售价 ¥4 一根">We plan to charge ¥4 a straw</h3><p data-zh="接下来要问大家愿不愿意付这个价。">The next job is asking people whether they’d pay it.</p></li>
+    </ul>
+  </div>
+  <div class="know-b">
+    <h2 data-zh="我们还不知道的">What we don’t know yet</h2>
+    <ul>
+      <li><h3 data-zh="珠子溶解得多快">How fast the beads dissolve</h3><p data-zh="喝完一杯之前能不能全部溶解，也还不知道。">Or whether they’re gone before you finish the drink.</p></li>
+      <li><h3 data-zh="每种营养放多少">How much of each nutrient goes in</h3><p data-zh="这要由真正的食品科学家来决定。我们才十年级。">A real food scientist has to set that. We’re in Year 10.</p></li>
+      <li><h3 data-zh="能不能通过食品安全测试">If it passes food safety tests</h3><p data-zh="我们的原型是模型，不能用来喝。">Our prototype is a model. Nobody should drink from it.</p></li>
+      <li><h3 data-zh="扔掉之后会怎样">What happens after you bin it</h3><p data-zh="所以我们不会说它可以堆肥。">That’s why we don’t call it compostable.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="team" id="team" aria-labelledby="teamT">
+  <h2 id="teamT" data-zh="六个学生，一根吸管。">Six students, one straw.</h2>
+  <ul class="tube">
+    <li><img src="img/team/judy.jpg" alt="" width="400" height="400"><h3>Judy</h3><p data-zh="首席执行官">CEO</p></li>
+    <li><img src="img/team/marina.jpg" alt="" width="400" height="400"><h3>Marina</h3><p data-zh="产品设计">Product design</p></li>
+    <li><img src="img/team/jeremy.jpg" alt="" width="400" height="400"><h3>Jeremy</h3><p data-zh="技术与网站">IT and website</p></li>
+    <li><img src="img/team/jayden.jpg" alt="" width="400" height="400"><h3>Jayden</h3><p data-zh="财务">Finance</p></li>
+    <li><img src="img/team/aria.jpg" alt="" width="400" height="400"><h3>Aria</h3><p data-zh="市场营销">Marketing</p></li>
+    <li><img src="img/team/nathan.jpg" alt="" width="400" height="400"><h3>Nathan</h3><p data-zh="运营">Operations</p></li>
+  </ul>
+</section>
+
+<section class="faq" id="faq" aria-labelledby="faqT">
+  <h2 id="faqT" data-zh="大家常问的">Things people ask us</h2>
+  <div>
+    <details><summary data-zh="现在能买到吗？">Can I buy one?</summary><p data-zh="还不能。RE: 是学生做的原型概念，这个网站也不是商店。">Not yet. RE: is a student prototype concept, and this site isn’t a shop.</p></details>
+    <details><summary data-zh="为什么不直接吃药片？">Why not just take a pill?</summary><p data-zh="药片更便宜，我们也不说吸管效果更好。但药片要记得带、找水、吞下去。RE: 放进你已经拿在手里的饮料就行。我们觉得这样更容易坚持。">A pill is cheaper, and we’re not claiming a straw works better. But you have to remember a pill, find water and swallow it. RE: goes into a drink you’re already holding, and we think that’s easier to stick with.</p></details>
+    <details><summary data-zh="不是已经有珠粒吸管了吗？">Don’t bead straws already exist?</summary><p data-zh="是的，我们不是第一个。RE: 想做的是面向中国成年人、能配任何冷饮的品牌，一个名字下面有三款。">Yes, and we’re not the first. What we want to build is a brand for adults in China that works with any cold drink, with three versions under one name.</p></details>
+    <details><summary data-zh="它安全吗？">Is it safe?</summary><p data-zh="我们还不能这么说。成分、剂量、材料和标签都需要正式测试和审查。在那之前，我们的原型只能看，不能喝。">We can’t say that yet. The ingredients, the amounts, the material and the labelling all need proper testing and approval. Until then our prototype is for looking at, not drinking from.</p></details>
+    <details><summary data-zh="它环保吗？">Is it better for the environment?</summary><p data-zh="计划使用植物基材料而不是塑料。但植物基不等于随处都能降解，所以在有证据之前，我们不做环保宣称。">The plan is a plant-based material instead of plastic. Plant-based doesn’t mean it breaks down anywhere you drop it, so we won’t make an environmental claim until we have evidence.</p></details>
+  </div>
+</section>
+</main>
+
+<footer class="end" id="end">
+  <canvas id="pit" aria-hidden="true"></canvas>
+  <div class="end-t">
+    <svg class="end-mark" role="img" aria-label="RE:"><use href="#mark"/></svg>
+    <p data-zh="重新定义你的喝法。">Rethink the way you drink.</p>
+  </div>
+  <div class="end-b"><span data-zh="杭州 HAWKS 26/27 学生项目。概念网站，不是商店。">A HAWKS 26/27 student project from Hangzhou. Concept site, not a shop.</span><a href="#home" data-zh="回到顶部">Back to the top</a></div>
+</footer>
+
+<noscript><style>.load{display:none}.story{height:auto!important}.stage{position:static!important;height:auto!important}.beat{position:static!important;visibility:visible!important;opacity:1!important}</style></noscript>
+<script src="app.js" defer></script>
+</body>
+</html>
