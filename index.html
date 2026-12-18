@@ -24,6 +24,9 @@
     <a href="#inside" data-zh="内部结构">Inside</a>
     <a href="#sip" data-zh="试喝一口">Take a sip</a>
     <a href="#lines" data-zh="三款产品">The three</a>
+    <a href="#bottles" data-zh="水瓶">Bottles</a>
+    <a href="#merch"><span data-zh="周边">Merch</span><b id="navBag" hidden></b></a>
+    <a href="#checkup" data-zh="每月一盒">Monthly box</a>
     <a href="#film" data-zh="广告片">Advert</a>
     <a href="#road" data-zh="我们的进展">Progress</a>
     <a href="#team" data-zh="团队">Team</a>
@@ -49,7 +52,7 @@
       </div>
     </div>
 
-    <p class="beat calm" data-in="1.2" data-out="3.4" data-zh="不用冲粉。<br>不用摇。<br>不用多带一个瓶子。">No powder. <br>No shaking. <br>No extra bottle.</p>
+    <p class="beat calm" data-in="1.2" data-out="3.4" data-zh="不用冲粉。<br>不用摇。<br>不会弄得到处都是。">No powder. <br>No shaking. <br>No mess.</p>
 
     <div class="beat tl" data-in="3.74" data-out="4.28">
       <h2 data-zh="它看起来像吸管，<br>因为它就是吸管。">It looks like a straw <br>because it is one.</h2>
@@ -100,26 +103,143 @@
 
     <div class="beat tl line" data-in="12.14" data-out="12.86" id="b-vita">
       <h2>RE:VITA</h2>
-      <p class="big" data-zh="维生素 A、B1、B2、B12 和 C。">Vitamins A, B1, B2, B12 and C.</p>
+      <p class="big" data-zh="B 族维生素、C、D3 和锌。">B vitamins, C, D3 and zinc.</p>
       <p data-zh="为早晨设计，配你桌上那杯饮料。">Planned for the morning, with whatever’s on your desk.</p>
       <p class="small" data-zh="3D 概念图。剂量还没有确定。">3D concept render. No dose has been set.</p>
       <p class="small tip" data-zh="拖动包装可以转动它。">Drag the pack to spin it.</p>
     </div>
     <div class="beat tl line" data-in="13.20" data-out="14.06" id="b-hydrate">
       <h2>RE:HYDRATE</h2>
-      <p class="big" data-zh="电解质。">Electrolytes.</p>
+      <p class="big" data-zh="钠、钾和镁。">Sodium, potassium and magnesium.</p>
       <p data-zh="为跑步、比赛或体育课之后设计。">Planned for after a run, a match or PE.</p>
       <p class="small" data-zh="3D 概念图。剂量还没有确定。">3D concept render. No dose has been set.</p>
       <p class="small tip" data-zh="拖动包装可以转动它。">Drag the pack to spin it.</p>
     </div>
     <div class="beat tl line" data-in="14.40" data-out="16.70" id="b-glow">
       <h2>RE:GLOW</h2>
-      <p class="big" data-zh="胶原蛋白。">Collagen.</p>
+      <p class="big" data-zh="胶原蛋白、透明质酸和维生素 C。">Collagen, hyaluronic acid and vitamin C.</p>
       <p data-zh="为成年人的晚间放松时刻设计。我们不做任何美容宣称。">Planned for adults winding down in the evening. We make no beauty claims.</p>
       <p class="small" data-zh="3D 概念图。剂量还没有确定。">3D concept render. No dose has been set.</p>
       <p class="small tip" data-zh="拖动包装可以转动它。">Drag the pack to spin it.</p>
     </div>
   </div>
+</section>
+
+<section class="bottles" id="bottles" data-k="glow" aria-labelledby="btT">
+  <div class="bt-scene" id="btScene">
+    <div class="bt-set on" data-k="glow" aria-hidden="true">
+      <picture><source media="(max-aspect-ratio:95/100)" srcset="img/bottles/glow-t0.webp"><img src="img/bottles/glow-w0.webp" alt="" width="2400" height="1350" loading="lazy"></picture>
+      <picture class="bt-in"><source media="(max-aspect-ratio:95/100)" srcset="img/bottles/glow-t1.webp"><img src="img/bottles/glow-w1.webp" alt="" width="2400" height="1350" loading="lazy"></picture>
+      <div class="bt-drop"><picture><source media="(max-aspect-ratio:95/100)" srcset="img/bottles/glow-ts.webp"><img src="img/bottles/glow-ws.webp" alt="" loading="lazy"></picture></div>
+    </div>
+    <div class="bt-set" data-k="hydrate" aria-hidden="true">
+      <picture><source media="(max-aspect-ratio:95/100)" srcset="img/bottles/hydrate-t0.webp"><img src="img/bottles/hydrate-w0.webp" alt="" width="2400" height="1350" loading="lazy"></picture>
+      <picture class="bt-in"><source media="(max-aspect-ratio:95/100)" srcset="img/bottles/hydrate-t1.webp"><img src="img/bottles/hydrate-w1.webp" alt="" width="2400" height="1350" loading="lazy"></picture>
+      <div class="bt-drop"><picture><source media="(max-aspect-ratio:95/100)" srcset="img/bottles/hydrate-ts.webp"><img src="img/bottles/hydrate-ws.webp" alt="" loading="lazy"></picture></div>
+    </div>
+    <div class="bt-set" data-k="vita" aria-hidden="true">
+      <picture><source media="(max-aspect-ratio:95/100)" srcset="img/bottles/vita-t0.webp"><img src="img/bottles/vita-w0.webp" alt="" width="2400" height="1350" loading="lazy"></picture>
+      <picture class="bt-in"><source media="(max-aspect-ratio:95/100)" srcset="img/bottles/vita-t1.webp"><img src="img/bottles/vita-w1.webp" alt="" width="2400" height="1350" loading="lazy"></picture>
+      <div class="bt-drop"><picture><source media="(max-aspect-ratio:95/100)" srcset="img/bottles/vita-ts.webp"><img src="img/bottles/vita-ws.webp" alt="" loading="lazy"></picture></div>
+    </div>
+    <canvas id="bt3d" aria-hidden="true"></canvas>
+    <div class="bt-dots" id="btDots" aria-hidden="true"></div>
+    <p class="bt-hint" id="btHint" aria-hidden="true" data-zh="拖动来转一转">Drag to spin it</p>
+  </div>
+  <div class="bt-text">
+    <h2 id="btT" data-zh="每根吸管，<br>配一个瓶子。">A bottle for <br>each straw.</h2>
+    <p class="bt-lead" data-zh="珠粒吸管比普通吸管粗，大多数瓶盖插不进去，放在包里也容易压坏。这三个瓶子就是为它设计的。不想用吸管？打开小盖直接喝。">Bead straws are too wide for most lids, and loose ones get squashed in your bag. These three are designed around them. Don’t fancy a straw? Flip the little cap and drink from the spout.</p>
+    <div class="drinks" id="btPick" role="radiogroup" aria-label="Bottle" data-zh-label="水瓶">
+      <button type="button" role="radio" aria-checked="true" data-bottle="glow">RE:GLOW</button>
+      <button type="button" role="radio" aria-checked="false" data-bottle="hydrate">RE:HYDRATE</button>
+      <button type="button" role="radio" aria-checked="false" data-bottle="vita">RE:VITA</button>
+    </div>
+    <div class="bt-info" aria-live="polite"><h3 id="btH"></h3><p id="btP"></p></div>
+    <div class="bt-feats" id="btFeats" role="group" aria-label="Look closer" data-zh-label="看细节"></div>
+    <div class="bt-make">
+      <div><h3 id="btSlT" data-zh="选一个瓶套">Pick a sleeve</h3><div class="bt-sw" id="btSw" role="group" aria-labelledby="btSlT"></div></div>
+      <div><label for="btName" data-zh="印上名字">Put a name on it</label><input id="btName" type="text" maxlength="12" autocomplete="off" spellcheck="false" placeholder="RE:" ></div>
+    </div>
+    <div class="bt-buy"><button type="button" class="ck-cal" id="btAdd"><span data-zh="放进我的袋子">Put it in my bag</span><b>¥108</b></button><a href="#merch" id="btBag" hidden></a></div>
+    <p class="small" data-zh="3D 概念图，瓶子还没有做出来，也还没有开卖。没有我们的瓶子也可以，普通杯子就能用。">3D concept. We haven’t made these yet, so they’re not on sale. You don’t need one either. An ordinary cup works too.</p>
+  </div>
+</section>
+
+<section class="merch" id="merch" aria-labelledby="meT">
+  <div class="me-t">
+    <h2 id="meT" data-zh="把瓶子<br>带回家。">Keep the <br>bottle.</h2>
+    <p data-zh="吸管用完就没了，瓶子可以一直用。所以我们想把瓶子做成周边单独卖，不买吸管也能买。现在还没有开卖，不过你可以先装一袋，看看一共多少钱。">A straw is gone after one drink. A bottle isn’t, so we want to sell these as merch, even if you never buy a straw. They’re not on sale yet, but you can fill a bag and see what it comes to.</p>
+  </div>
+  <div class="me-row" id="meRow">
+    <article data-k="glow">
+      <button type="button" class="me-pic" data-see="glow" aria-label="See the RE:GLOW bottle in 3D" data-zh-label="用 3D 看 RE:GLOW 的瓶子"><img src="img/bottles/merch-glow.webp" alt="" width="960" height="1080" loading="lazy"></button>
+      <div class="me-info"><h3 data-zh="粉色随行杯">The blush tumbler</h3><p data-zh="玫瑰金圈、翻盖，杯嘴上还有一个金色小盖。">Rose gold rings, a flip cover and a gold cap on the spout.</p>
+        <button type="button" class="me-add" data-pack="bottle"><span data-zh="只要瓶子">Bottle only</span><b>¥108</b></button>
+        <button type="button" class="me-add" data-pack="kit"><span data-zh="瓶子加 15 根吸管">With 15 straws</span><b>¥168</b></button></div>
+    </article>
+    <article data-k="hydrate">
+      <button type="button" class="me-pic" data-see="hydrate" aria-label="See the RE:HYDRATE bottle in 3D" data-zh-label="用 3D 看 RE:HYDRATE 的瓶子"><img src="img/bottles/merch-hydrate.webp" alt="" width="960" height="1080" loading="lazy"></button>
+      <div class="me-info"><h3 data-zh="健身水瓶">The gym bottle</h3><p data-zh="不锈钢内胆、拇指就能打开的锁扣、哑光握把。">Steel inside, a lock you open with your thumb and a matte grip.</p>
+        <button type="button" class="me-add" data-pack="bottle"><span data-zh="只要瓶子">Bottle only</span><b>¥108</b></button>
+        <button type="button" class="me-add" data-pack="kit"><span data-zh="瓶子加 15 根吸管">With 15 straws</span><b>¥168</b></button></div>
+    </article>
+    <article data-k="vita">
+      <button type="button" class="me-pic" data-see="vita" aria-label="See the RE:VITA bottle in 3D" data-zh-label="用 3D 看 RE:VITA 的瓶子"><img src="img/bottles/merch-vita.webp" alt="" width="960" height="1080" loading="lazy"></button>
+      <div class="me-info"><h3 data-zh="桌面水瓶">The desk bottle</h3><p data-zh="磨砂瓶身，瓶盖里有一圈防潮密封。">Frosted, with a ring in the lid to keep damp air out.</p>
+        <button type="button" class="me-add" data-pack="bottle"><span data-zh="只要瓶子">Bottle only</span><b>¥108</b></button>
+        <button type="button" class="me-add" data-pack="kit"><span data-zh="瓶子加 15 根吸管">With 15 straws</span><b>¥168</b></button></div>
+    </article>
+  </div>
+  <div class="me-bag">
+    <div class="me-bt"><h3 id="bagT" data-zh="你的袋子">Your bag</h3>
+      <p data-zh="这里不能付款。瓶子和吸管都还没有做出来，价格也只是计划。你可以把清单复制下来，免得忘了。">You can’t pay here. The bottles and straws don’t exist yet, and the prices are only planned. Copy your list if you want to remember it.</p></div>
+    <div class="slip" aria-labelledby="bagT" role="group">
+      <p class="slip-0" id="bagNone" data-zh="还是空的。选一个瓶子，或者配一盒吸管吧。">Nothing in here yet. Pick a bottle or fill a monthly box.</p>
+      <ul id="bagList"></ul>
+      <div class="slip-t" id="bagSum" hidden><span id="bagSumT">Total</span><output id="bagTotal">¥0</output></div>
+      <div class="slip-b" id="bagBtns" hidden><button type="button" class="ck-cal" id="bagCopy" data-zh="复制我的清单">Copy my list</button><button type="button" id="bagClear" data-zh="清空">Empty it</button></div>
+      <p class="ck-said" id="bagSaid" role="status"></p>
+    </div>
+  </div>
+</section>
+
+<section class="checkup" id="checkup" aria-labelledby="ckT">
+  <div class="bx">
+  <div class="bx-a ck-a">
+    <h2 id="ckT" data-zh="装满你的<br>每月一盒。">Fill your <br>monthly box.</h2>
+    <p class="bx-lead" data-zh="一盒 30 根吸管，一天一根。告诉我们你的一周，我们来帮你配。">A box is 30 straws, one for each day. Tell us about your week and we’ll work out which ones go in.</p>
+    <h3 id="wkT" data-zh="你的一周是怎样的？">What’s your week like?</h3>
+    <div class="wk" id="wk" role="group" aria-labelledby="wkT"></div>
+    <h3 id="lowT" data-zh="上次体检，有哪项偏低吗？">Was anything low at your last check-up?</h3>
+    <div class="drinks bx-low" id="bxLow" role="group" aria-labelledby="lowT"><button type="button" aria-pressed="false" data-p="b" data-zh="B 族维生素">B vitamins</button><button type="button" aria-pressed="false" data-p="c" data-zh="维生素 C">Vitamin C</button><button type="button" aria-pressed="false" data-p="d" data-zh="维生素 D">Vitamin D</button><button type="button" aria-pressed="false" data-p="zinc" data-zh="锌">Zinc</button><button type="button" aria-pressed="false" data-p="magnesium" data-zh="镁">Magnesium</button><button type="button" aria-pressed="false" data-p="potassium" data-zh="钾">Potassium</button><button type="button" aria-pressed="false" data-p="iron" data-zh="铁">Iron</button></div>
+    <p class="bx-why" id="bxWhy" aria-live="polite"></p>
+    <p class="small" data-zh="吸管是食品，含量很少，不能治疗缺乏症。如果有一项偏低，请按医生说的做，加吸管之前也先问医生。">A straw is food. It only holds a little, so it can’t fix a low result. Do what your doctor says, and ask them before you add one.</p>
+    <h3 id="nxT" data-zh="下次体检是什么时候？">When’s your next check-up?</h3>
+    <p class="bx-say"><label><span data-zh="我上次体检是">I last went</span> <select id="ckLast"></select></label> <label><span data-zh="医生让我">and I go</span> <select id="ckEvery"><option value="6" data-zh="每 6 个月去一次">every 6 months</option><option value="12" data-zh="每年去一次">every year</option></select></label></p>
+    <div class="bx-due"><p id="ckDue" aria-live="polite"></p><button type="button" class="ck-cal" id="ckCal" data-zh="加到我的日历">Add it to my calendar</button></div>
+    <p class="ck-said" id="ckSaid" role="status"></p>
+    <button type="button" class="bx-bar" id="bxBar"><span aria-hidden="true"><i data-k="vita"></i><b></b><i data-k="hydrate"></i><b></b><i data-k="glow"></i><b></b></span><em data-zh="看看你的盒子">See your box</em></button>
+  </div>
+  <div class="bx-b" id="match">
+    <div class="bx-wd" id="bxWd" aria-hidden="true"></div>
+    <div class="bx-tray" id="bxTray" role="group" aria-label="Your 30 days" data-zh-label="你的 30 天"><span id="bxFrom" aria-hidden="true"></span></div>
+    <p class="bx-tip" id="bxTip" aria-live="polite"></p>
+    <ul class="bx-list" id="bxList">
+      <li data-k="vita"><button type="button" data-see="vita" aria-label="RE:VITA, see its bottle" data-zh-label="RE:VITA，看它的瓶子">RE:VITA</button><p></p><output></output><img src="img/box/straw-vita.webp" alt="" width="1600" height="96" loading="lazy"></li>
+      <li data-k="hydrate"><button type="button" data-see="hydrate" aria-label="RE:HYDRATE, see its bottle" data-zh-label="RE:HYDRATE，看它的瓶子">RE:HYDRATE</button><p></p><output></output><img src="img/box/straw-hydrate.webp" alt="" width="1600" height="96" loading="lazy"></li>
+      <li data-k="glow"><button type="button" data-see="glow" aria-label="RE:GLOW, see its bottle" data-zh-label="RE:GLOW，看它的瓶子">RE:GLOW</button><p></p><output></output><img src="img/box/straw-glow.webp" alt="" width="1600" height="96" loading="lazy"></li>
+    </ul>
+    <div class="bx-pay"><p><b>¥96</b><span data-zh="一个月<br>每根 ¥3.20">a month<br>¥3.20 a straw</span></p><button type="button" class="ck-cal" id="bxAdd"></button><button type="button" class="bx-save" id="moSave" data-zh="保存成图片">Save as a picture</button></div>
+    <p class="ck-said" id="moSaid" role="status"></p>
+    <p class="small" data-zh="仅限成年人。3D 概念图。配方和价格都只是计划，现在还不能购买。你在这里选的内容只留在这个页面上，我们看不到。">Adults only. 3D concept. The recipes and prices are plans, so you can’t buy a box yet. What you pick stays on this page and we never see it.</p>
+  </div>
+  </div>
+  <div class="later"><div><h3 data-zh="以后的想法：Precision Care">An idea for later: Precision Care</h3><p data-zh="每根吸管只放一种营养，比如镁、铁或维生素 D，每月的盒子配同色的瓶套。这需要医生参与，也需要更多审批，所以现在还只是想法。">Straws with just one nutrient in them, like magnesium, iron or vitamin D, and a sleeve to match your monthly box. It would need doctors and a lot more approval, so for now it’s only an idea.</p>
+      <div class="idea" id="idea" role="group" aria-label="See the sleeve" data-zh-label="看看瓶套">
+        <button type="button" data-c="#b9a2e0" style="--c:#b9a2e0"><i aria-hidden="true"></i><span data-zh="镁">Magnesium</span></button>
+        <button type="button" data-c="#e0a35c" style="--c:#e0a35c"><i aria-hidden="true"></i><span data-zh="铁">Iron</span></button>
+        <button type="button" data-c="#f1cf52" style="--c:#f1cf52"><i aria-hidden="true"></i><span data-zh="维生素 D">Vitamin D</span></button>
+      </div></div></div>
 </section>
 
 <section class="film" id="film" aria-labelledby="filmT">
@@ -184,10 +304,13 @@
 <section class="faq" id="faq" aria-labelledby="faqT">
   <h2 id="faqT" data-zh="大家常问的">Things people ask us</h2>
   <div>
-    <details><summary data-zh="现在能买到吗？">Can I buy one?</summary><p data-zh="还不能。RE: 是学生做的原型概念，这个网站也不是商店。">Not yet. RE: is a student prototype concept, and this site isn’t a shop.</p></details>
+    <details><summary data-zh="现在能买到吗？">Can I buy one?</summary><p data-zh="还不能。RE: 是学生做的原型概念。你可以在“周边”里装一袋，看看计划的价格，但不会真的下单。">Not yet. RE: is a student prototype concept. You can fill a bag in the merch part to see what we plan to charge, but it doesn’t order anything.</p></details>
     <details><summary data-zh="为什么不直接吃药片？">Why not just take a pill?</summary><p data-zh="药片更便宜，我们也不说吸管效果更好。但药片要记得带、找水、吞下去。RE: 放进你已经拿在手里的饮料就行。我们觉得这样更容易坚持。">A pill is cheaper, and we’re not claiming a straw works better. But you have to remember a pill, find water and swallow it. RE: goes into a drink you’re already holding, and we think that’s easier to stick with.</p></details>
     <details><summary data-zh="不是已经有珠粒吸管了吗？">Don’t bead straws already exist?</summary><p data-zh="是的，我们不是第一个。RE: 想做的是面向中国成年人、能配任何冷饮的品牌，一个名字下面有三款。">Yes, and we’re not the first. What we want to build is a brand for adults in China that works with any cold drink, with three versions under one name.</p></details>
     <details><summary data-zh="它安全吗？">Is it safe?</summary><p data-zh="我们还不能这么说。成分、剂量、材料和标签都需要正式测试和审查。在那之前，我们的原型只能看，不能喝。">We can’t say that yet. The ingredients, the amounts, the material and the labelling all need proper testing and approval. Until then our prototype is for looking at, not drinking from.</p></details>
+    <details><summary data-zh="一定要用你们的瓶子吗？">Do I need your bottle?</summary><p data-zh="不用。任何敞口杯子都可以。瓶子是给想随身带的人准备的，因为珠粒吸管太粗，插不进大多数瓶盖。">No. Any open cup works. The bottles are for people who want to carry it around, because a bead straw is too wide for most lids.</p></details>
+    <details><summary data-zh="奶茶店能买到吗？">Will tea shops have them?</summary><p data-zh="我们希望可以。计划是先在杭州的三家店试卖，¥3 加一根，包装上的码会打开这个网站。现在还没有店铺答应。">We hope so. The plan is to start with three shops in Hangzhou, where you could add one to your drink for ¥3. The code on the wrapper would open this website. No shop has said yes yet.</p></details>
+    <details><summary data-zh="你们会看到我的体检结果吗？">Do you see my check-up results?</summary><p data-zh="不会，我们也不会让你上传。日历提醒是在你自己的设备上生成的，你在页面上选的内容不会保存，也不会发送。">No, and we’ll never ask you to upload them. The reminder is made on your own device, and what you tap on the page isn’t saved or sent.</p></details>
     <details><summary data-zh="它环保吗？">Is it better for the environment?</summary><p data-zh="计划使用植物基材料而不是塑料。但植物基不等于随处都能降解，所以在有证据之前，我们不做环保宣称。">The plan is a plant-based material instead of plastic. Plant-based doesn’t mean it breaks down anywhere you drop it, so we won’t make an environmental claim until we have evidence.</p></details>
   </div>
 </section>
@@ -199,7 +322,7 @@
     <svg class="end-mark" role="img" aria-label="RE:"><use href="#mark"/></svg>
     <p data-zh="重新定义你的喝法。">Rethink the way you drink.</p>
   </div>
-  <div class="end-b"><span data-zh="杭州 HAWKS 26/27 学生项目。概念网站，不是商店。">A HAWKS 26/27 student project from Hangzhou. Concept site, not a shop.</span><a href="#home" data-zh="回到顶部">Back to the top</a></div>
+  <div class="end-b"><span data-zh="杭州 HAWKS 26/27 学生项目。概念网站，暂未发售。">A HAWKS 26/27 student project from Hangzhou. Concept site. Nothing is on sale yet.</span><a href="#home" data-zh="回到顶部">Back to the top</a></div>
 </footer>
 
 <noscript><style>.load{display:none}.story{height:auto!important}.stage{position:static!important;height:auto!important}.beat{position:static!important;visibility:visible!important;opacity:1!important}</style></noscript>
